@@ -1,0 +1,6 @@
+{
+  "name": "Homestay Booking Portal",
+  "description": "A premium, fully interactive homestay booking and property management portal featuring high-quality room showcases, a reservation system, secure admin control panel, and an AI chat concierge.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
